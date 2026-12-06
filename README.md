@@ -3,10 +3,11 @@
 [![macOS 12+](https://img.shields.io/badge/macOS-12%2B%20Universal-111827?style=flat-square&logo=apple)](https://slipout.app/?ref=github-mcp)
 [![Transport: stdio](https://img.shields.io/badge/MCP%20Transport-local%20stdio-2563EB?style=flat-square)](https://slipout.app/ai-coding-tools-setup/)
 [![Offline](https://img.shields.io/badge/100%25%20Offline-Zero%20Telemetry-059669?style=flat-square)](https://slipout.app/privacy/)
+[![Glama MCP Server](https://glama.ai/mcp/servers/Ilymfa/slipout-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Ilymfa/slipout-mcp)
 
 Official open-source **Model Context Protocol (MCP)** `stdio` server (`src/index.mjs`), configuration templates, and tool schema for **[Slipout](https://slipout.app/?ref=github-mcp)** — a native SwiftUI away-screen for macOS.
 
-Press **`⇧⌘L`** when stepping away to grab coffee or rest your eyes: Slipout locks keyboard & mouse across all displays, keeps your Mac awake without root privileges (`IOPMAssertion`), blurs your code behind live Frosted Glass, and floats a status card that glows amber the second **Claude Code, Codex, Cursor, Windsurf, Trae, Cline, or Zed** stops waiting for approval.
+Press **`⇧⌘L`** when stepping away for a quick break or resting your eyes: Slipout locks keyboard & mouse across all displays, keeps your Mac awake and your desk visibly active without root privileges (`IOPMAssertion`), blurs your code behind live Frosted Glass, and floats a status card that glows amber the second **Claude Code, Codex, Cursor, Windsurf, Trae, Cline, or Zed** stops waiting for approval—so you spot it immediately when glancing back from across the room or returning to your desk.
 
 ![Slipout Frosted Lock Screen Live AI Coding Status](assets/demo-ai-lock-screen.gif)
 
@@ -116,6 +117,7 @@ HELPER="/Applications/Slipout.app/Contents/MacOS/slipout-status"
 
 - **Homepage**: [https://slipout.app](https://slipout.app/?ref=github-mcp)
 - **30-Second Setup Guide**: [https://slipout.app/ai-coding-tools-setup/](https://slipout.app/ai-coding-tools-setup/)
+- **Glama MCP Listing & Inspector**: [Slipout MCP on Glama](https://glama.ai/mcp/servers/Ilymfa/slipout-mcp) — browse exposed tools, quality score, and test online with [MCP Inspector](https://glama.ai/mcp/inspector)
 - **Agent Integration Spec (`integrate.md`)**: [integrate.md](integrate.md) · [https://slipout.app/integrate.md](https://slipout.app/integrate.md)
 - **60-Second Video Walkthrough**: [YouTube Demo](https://youtu.be/6JrJbl1pSeQ)
 - **Support**: `support@slipout.app`
