@@ -4,7 +4,7 @@
 [![Transport: stdio](https://img.shields.io/badge/MCP%20Transport-local%20stdio-2563EB?style=flat-square)](https://slipout.app/ai-coding-tools-setup/)
 [![Offline](https://img.shields.io/badge/100%25%20Offline-Zero%20Telemetry-059669?style=flat-square)](https://slipout.app/privacy/)
 
-Official **Model Context Protocol (MCP)** integration guide, configuration templates, and tool schema for **[Slipout](https://slipout.app/?ref=github-mcp)** — a native SwiftUI away-screen for macOS.
+Official open-source **Model Context Protocol (MCP)** `stdio` server (`src/index.mjs`), configuration templates, and tool schema for **[Slipout](https://slipout.app/?ref=github-mcp)** — a native SwiftUI away-screen for macOS.
 
 Press **`⇧⌘L`** when stepping away to grab coffee or rest your eyes: Slipout locks keyboard & mouse across all displays, keeps your Mac awake without root privileges (`IOPMAssertion`), blurs your code behind live Frosted Glass, and floats a status card that glows amber the second **Claude Code, Codex, Cursor, Windsurf, Trae, Cline, or Zed** stops waiting for approval.
 

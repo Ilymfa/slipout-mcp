@@ -1,0 +1,35 @@
+{
+  "name": "slipout-mcp",
+  "version": "1.0.0",
+  "description": "Local stdio MCP server for Slipout (macOS) — display live AI coding agent progress and amber approval alerts on your frosted Mac lock screen.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "slipout-mcp": "./src/index.mjs"
+  },
+  "main": "./src/index.mjs",
+  "scripts": {
+    "start": "node ./src/index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "macos",
+    "slipout",
+    "claude-code",
+    "cursor",
+    "codex",
+    "lock-screen",
+    "ai-coding"
+  ],
+  "author": "Tao <support@slipout.app>",
+  "homepage": "https://slipout.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ilymfa/slipout-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
