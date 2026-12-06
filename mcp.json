@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slipout": {
+      "command": "/Applications/Slipout.app/Contents/MacOS/slipout-status",
+      "args": ["mcp"]
+    }
+  }
+}
