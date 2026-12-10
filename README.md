@@ -4,6 +4,7 @@
 [![Transport: stdio](https://img.shields.io/badge/MCP%20Transport-local%20stdio-2563EB?style=flat-square)](https://slipout.app/ai-coding-tools-setup/)
 [![Offline](https://img.shields.io/badge/100%25%20Offline-Zero%20Telemetry-059669?style=flat-square)](https://slipout.app/privacy/)
 [![Glama MCP Server](https://glama.ai/mcp/servers/Ilymfa/slipout-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Ilymfa/slipout-mcp)
+[![Slipout Mcp on AI Agents Listing](https://aiagentslisting.com/slipout-mcp/badge.svg?claim=1b7a1d25d4d3a077874e3e7107ce9800)](https://aiagentslisting.com/mcp/slipout-mcp)
 
 Official open-source **Model Context Protocol (MCP)** `stdio` server (`src/index.mjs`), configuration templates, and tool schema for **[Slipout](https://slipout.app/?ref=github-mcp)** — a native SwiftUI away-screen for macOS.
 
