@@ -8,7 +8,7 @@
 
 Official open-source **Model Context Protocol (MCP)** `stdio` server (`src/index.mjs`), configuration templates, and tool schema for **[Slipout](https://slipout.app/?ref=github-mcp)** — a native SwiftUI away-screen for macOS.
 
-Press **`⇧⌘L`** when stepping away for a quick break or resting your eyes: Slipout locks keyboard & mouse across all displays, keeps your Mac awake and your desk visibly active without root privileges (`IOPMAssertion`), blurs your code behind live Frosted Glass, and floats a status card that glows amber the second **Claude Code, Codex, Cursor, Windsurf, Trae, Cline, or Zed** stops waiting for approval—so you spot it immediately when glancing back from across the room or returning to your desk.
+Press **`⇧⌘L`** when stepping away for a quick break or resting your eyes: Slipout locks keyboard & mouse across all displays, keeps your Mac awake and your desk visibly active without root privileges (`IOPMAssertion`), blurs your code behind live Frosted Glass, and floats a status card that glows amber the second **Claude Code, Codex, Cursor, Qoder, WorkBuddy, Windsurf, Trae, Cline, or Zed** stops waiting for approval—so you spot it immediately when glancing back from across the room or returning to your desk.
 
 ![Slipout Frosted Lock Screen Live AI Coding Status](assets/demo-ai-lock-screen.gif)
 
@@ -34,7 +34,7 @@ Download the signed & notarized Universal Binary (Apple Silicon & Intel, macOS 1
 - **Website & 7-day no-card free trial**: [https://slipout.app](https://slipout.app/?ref=github-mcp) ($9.99 one-time early-bird license after trial)
 - **Direct DMG**: [Slipout-latest.dmg](https://downloads.slipout.app/Slipout-latest.dmg)
 
-> **Using Claude Code, Codex, Antigravity, Cursor, Gemini CLI, OpenCode, or Kimi Code?**
+> **Using Claude Code, Codex (including ChatGPT Work), Antigravity, Cursor, Gemini CLI, OpenCode, Kimi Code, WorkBuddy, or Qoder?**
 > You don't even need to edit MCP JSON manually — open **Slipout → AI Coding Tools** and flip one switch. Slipout auto-manages zero-token native hooks (automatically backing up existing configs to `.slipout.bak`, guarding commands with binary existence checks, and restoring cleanly on toggle-off).
 
 ---
@@ -104,13 +104,15 @@ HELPER="/Applications/Slipout.app/Contents/MacOS/slipout-status"
 | Tool | Recommended Setup | Approval Alert |
 | :--- | :--- | :---: |
 | **Claude Code** | 1-switch native hook in Slipout (`~/.claude/settings.json`) | Yes |
-| **Codex** | 1-switch native hook in Slipout (`~/.codex/hooks.json`) | Yes |
+| **Codex / ChatGPT Work** | 1-switch native hook in Slipout (`~/.codex/hooks.json` & `config.toml`) | Yes |
 | **Antigravity** | 1-switch native hook in Slipout (`~/.gemini/config/hooks.json`) | Yes |
 | **Cursor** | 1-switch native hook in Slipout (`~/.cursor/hooks.json`) | Yes |
 | **Gemini CLI** | 1-switch native hook in Slipout (`~/.gemini/settings.json`) | Status & Done |
 | **OpenCode** | 1-switch native plugin in Slipout | Status & Done |
 | **Kimi Code** | 1-switch native hook in Slipout (`~/.kimi-code/config.toml`) | Status & Done |
-| **Windsurf / Trae / Cline / Roo Code / Zed** | Local `stdio` MCP (`slipout-status mcp`) | Yes |
+| **WorkBuddy** | 1-switch native hook in Slipout (`~/.workbuddy/settings.json`) | Yes |
+| **Qoder** | 1-switch native hook in Slipout (`~/.qoder/settings.json`) | Yes |
+| **Windsurf / Trae / Cline / Roo Code / Zed** | Local `stdio` MCP (`slipout-status mcp`, auto-detects client tool name) | Yes |
 
 ---
 
@@ -118,6 +120,7 @@ HELPER="/Applications/Slipout.app/Contents/MacOS/slipout-status"
 
 - **Homepage**: [https://slipout.app](https://slipout.app/?ref=github-mcp)
 - **30-Second Setup Guide**: [https://slipout.app/ai-coding-tools-setup/](https://slipout.app/ai-coding-tools-setup/)
+- **CLI, URL Scheme & Shortcuts Automation Guide**: [https://slipout.app/macos-automation-cli-shortcuts/](https://slipout.app/macos-automation-cli-shortcuts/)
 - **Glama MCP Listing & Inspector**: [Slipout MCP on Glama](https://glama.ai/mcp/servers/Ilymfa/slipout-mcp) — browse exposed tools, quality score, and test online with [MCP Inspector](https://glama.ai/mcp/inspector)
 - **Agent Integration Spec (`integrate.md`)**: [integrate.md](integrate.md) · [https://slipout.app/integrate.md](https://slipout.app/integrate.md)
 - **60-Second Video Walkthrough**: [YouTube Demo](https://youtu.be/6JrJbl1pSeQ)

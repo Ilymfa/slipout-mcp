@@ -20,24 +20,26 @@ If this AI coding tool supports local lifecycle hooks (shell commands triggered 
 
 - **When a task starts / model is thinking or running tools**:
   ```bash
-  "/Applications/Slipout.app/Contents/MacOS/slipout-status" running "<Session Title>" --id "<session-id>"
+  "/Applications/Slipout.app/Contents/MacOS/slipout-status" running "<Session Title>" --id "<session-id>" --name "<Tool Name>"
   ```
 - **When waiting for user approval / permission**:
   ```bash
-  "/Applications/Slipout.app/Contents/MacOS/slipout-status" waiting "<Session Title>" --id "<session-id>"
+  "/Applications/Slipout.app/Contents/MacOS/slipout-status" waiting "<Session Title>" --id "<session-id>" --name "<Tool Name>"
   ```
 - **When the task completes**:
   ```bash
-  "/Applications/Slipout.app/Contents/MacOS/slipout-status" done "<Session Title>" --id "<session-id>"
+  "/Applications/Slipout.app/Contents/MacOS/slipout-status" done "<Session Title>" --id "<session-id>" --name "<Tool Name>"
   ```
 - **When the task fails**:
   ```bash
-  "/Applications/Slipout.app/Contents/MacOS/slipout-status" fail "<Session Title>" --id "<session-id>"
+  "/Applications/Slipout.app/Contents/MacOS/slipout-status" fail "<Session Title>" --id "<session-id>" --name "<Tool Name>"
   ```
 - **When the session closes**:
   ```bash
-  "/Applications/Slipout.app/Contents/MacOS/slipout-status" clear --id "<session-id>"
+  "/Applications/Slipout.app/Contents/MacOS/slipout-status" clear --id "<session-id>" --name "<Tool Name>"
   ```
+
+For Claude-Code-compatible hooks on custom tools not yet built into Slipout, pass `--name "<Tool Name>"` (e.g. `claude-hook --name "Windsurf"`) so the lock screen displays the tool's real name instead of `Claude Code`. (Built-in one-switch presets include Claude Code, Codex / ChatGPT Work, Antigravity, Cursor, Gemini CLI, OpenCode, Kimi Code, WorkBuddy, and Qoder.)
 
 Wrap hook commands defensively (`if [ -x '...' ]; then ...; fi`) so removing or moving `Slipout.app` never interrupts the agent. Always preserve existing user hooks and back up config files before editing.
 
@@ -73,6 +75,14 @@ For long-running shell tasks (builds, tests, exports):
   && swift build \
   && "/Applications/Slipout.app/Contents/MacOS/slipout-status" done "Building release" --id "build"
 ```
+
+### Optional: Local Lock & Unlock Automation (CLI & `slipout://`)
+
+When the user enables **Settings → General → Script & Automation Control**, local scripts, Shortcuts, launchers, and proximity utilities can also lock or unlock Slipout using the local authorization token:
+
+- CLI: `"/Applications/Slipout.app/Contents/MacOS/slipout-status" lock --token "<LOCAL_TOKEN>"` (and `unlock` / `toggle`)
+- URL Scheme: `slipout://lock?token=<LOCAL_TOKEN>` (and `unlock` / `toggle`)
+- Full guide: `https://slipout.app/macos-automation-cli-shortcuts/`
 
 ---
 
